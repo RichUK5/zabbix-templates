@@ -1,0 +1,265 @@
+zabbix_export:
+  version: '6.0'
+  date: '2026-08-15T23:09:41Z'
+  groups:
+    - uuid: a571c0d144b14fd4a87a9d9b2aa9fcd6
+      name: Templates/Applications
+  templates:
+    - uuid: 2cf19270eeee441abe32cfddc2e98757
+      template: Nucleares
+      name: Nucleares
+      groups:
+        - name: Templates/Applications
+      items:
+        - uuid: 3677fbe8a0c64279bb260da0b03323ff
+          name: 'Ambient temperature'
+          type: HTTP_AGENT
+          key: nuc.AMBIENT_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: AMBIENT_TEMPERATURE
+        - uuid: ff881499f4d04f97b2af9efd8fb29744
+          name: 'Condensor temperature'
+          type: HTTP_AGENT
+          key: nuc.CONDENSER_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: CONDENSER_TEMPERATURE
+        - uuid: bfaa3a27e90a450da98f5c4fd8eec077
+          name: 'Coolant core vessel temperature'
+          type: HTTP_AGENT
+          key: nuc.COOLANT_CORE_VESSEL_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: COOLANT_CORE_VESSEL_TEMPERATURE
+        - uuid: 820dcbc4d21d44d0b7d00e3e189b4d84
+          name: 'Coolant secondary 1 temperature'
+          type: HTTP_AGENT
+          key: nuc.COOLANT_SEC_1_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: COOLANT_SEC_1_TEMPERATURE
+        - uuid: c21ab30920a64de78a8270ff2bdbf7e0
+          name: 'Coolant secondary 2 temperature'
+          type: HTTP_AGENT
+          key: nuc.COOLANT_SEC_2_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: COOLANT_SEC_2_TEMPERATURE
+        - uuid: 8c9dddaf64c6477f96d127f95b5f93f8
+          name: 'Core fuel 1 temperature'
+          type: HTTP_AGENT
+          key: nuc.CORE_FUEL_1_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: CORE_FUEL_1_TEMPERATURE
+        - uuid: 4c09ca4d83cd404c970d050877984de6
+          name: 'Core fuel 2 temperature'
+          type: HTTP_AGENT
+          key: nuc.CORE_FUEL_2_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: CORE_FUEL_2_TEMPERATURE
+        - uuid: 796e629384c4478e89b6bd96ee91903c
+          name: 'Core fuel 3 temperature'
+          type: HTTP_AGENT
+          key: nuc.CORE_FUEL_3_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: CORE_FUEL_3_TEMPERATURE
+        - uuid: c7693cc38c5648a5835c72957b2fb65f
+          name: 'Core fuel 4 temperature'
+          type: HTTP_AGENT
+          key: nuc.CORE_FUEL_4_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: CORE_FUEL_4_TEMPERATURE
+        - uuid: c7b4d6126116456ea57cbd53afcb438a
+          name: 'Core fuel 5 temperature'
+          type: HTTP_AGENT
+          key: nuc.CORE_FUEL_5_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: CORE_FUEL_5_TEMPERATURE
+        - uuid: b5eca0c1e33d4be6aa3431bb0ae6c645
+          name: 'Core fuel 6 temperature'
+          type: HTTP_AGENT
+          key: nuc.CORE_FUEL_6_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: CORE_FUEL_6_TEMPERATURE
+        - uuid: 8ea82c13ed9e4e8db83f1a5383d4f93b
+          name: 'Core fuel 7 temperature'
+          type: HTTP_AGENT
+          key: nuc.CORE_FUEL_7_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: CORE_FUEL_7_TEMPERATURE
+        - uuid: 03fdc2b94c974e5caa557510fad7f39a
+          name: 'Core fuel 8 temperature'
+          type: HTTP_AGENT
+          key: nuc.CORE_FUEL_8_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: CORE_FUEL_8_TEMPERATURE
+        - uuid: 4417ab097fcc483cb1169bb3ed980efd
+          name: 'Core fuel 9 temperature'
+          type: HTTP_AGENT
+          key: nuc.CORE_FUEL_9_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: CORE_FUEL_9_TEMPERATURE
+        - uuid: 8d40be0263674877a0d04ef7a82c65f4
+          name: 'Core fuel average temperature'
+          type: HTTP_AGENT
+          key: nuc.CORE_FUEL_AVG_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: CORE_FUEL_AVG_TEMPERATURE
+        - uuid: 437142abebce46f09f827071b8f94c34
+          name: 'Core temperature'
+          type: HTTP_AGENT
+          key: nuc.CORE_TEMP
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: CORE_TEMP
+          triggers:
+            - uuid: 1a18bcad91844a90ad8702305455d880
+              expression: last(/Nucleares/nuc.CORE_TEMP)>520
+              name: 'Core temperature (Disaster)'
+              priority: DISASTER
+            - uuid: 51c89bd136184179aa598b280e7fd7a5
+              expression: last(/Nucleares/nuc.CORE_TEMP)>420
+              name: 'Core temperature high (Warning)'
+              priority: WARNING
+              dependencies:
+                - name: 'Core temperature (Disaster)'
+                  expression: last(/Nucleares/nuc.CORE_TEMP)>520
+            - uuid: bfdd303fa74146b7b4f11e3d9e2489a5
+              expression: last(/Nucleares/nuc.CORE_TEMP)<280
+              name: 'Core temperature low (Warning)'
+              priority: WARNING
+        - uuid: c68c140ec1bc4f9da4e682dfd6304146
+          name: 'Pressurizer temperature'
+          type: HTTP_AGENT
+          key: nuc.PRESSURIZER_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: PRESSURIZER_TEMPERATURE
+        - uuid: 1f15bc4e70bd450d9217482d07ae7bbd
+          name: 'Control rods temperature'
+          type: HTTP_AGENT
+          key: nuc.RODS_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: RODS_TEMPERATURE
+        - uuid: ff26767e50d14509a32add7aeaf38bca
+          name: 'Steam turbine 0 temperature'
+          type: HTTP_AGENT
+          key: nuc.STEAM_TURBINE_0_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: STEAM_TURBINE_0_TEMPERATURE
+        - uuid: e76b3fcb4cf3429b87cbf618e2d2c52c
+          name: 'Steam turbine 1 temperature'
+          type: HTTP_AGENT
+          key: nuc.STEAM_TURBINE_1_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: STEAM_TURBINE_1_TEMPERATURE
+        - uuid: 601c430437e24619831c42a539f72d11
+          name: 'Steam turbine 2 temperature'
+          type: HTTP_AGENT
+          key: nuc.STEAM_TURBINE_2_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: STEAM_TURBINE_2_TEMPERATURE
+        - uuid: 4a6afb82c1c04525ad49f45b5573130d
+          name: 'Coolant secondary 0 temperature'
+          type: HTTP_AGENT
+          key: nuc.temp.COOLANT_SEC_0_TEMPERATURE
+          value_type: FLOAT
+          units: C
+          url: 'http://{HOST.HOST}:{$TELEMETRY.PORT}/'
+          query_fields:
+            - name: variable
+              value: COOLANT_SEC_0_TEMPERATURE
+      macros:
+        - macro: '{$TELEMETRY.PORT}'
+          value: '8785'
+  graphs:
+    - uuid: 6ff47481d01246ca9f4eef926b417427
+      name: 'Core temperature'
+      yaxismin: '140'
+      yaxismax: '560'
+      ymin_type_1: FIXED
+      ymax_type_1: FIXED
+      graph_items:
+        - color: 1A7C11
+          calc_fnc: ALL
+          item:
+            host: Nucleares
+            key: nuc.CORE_TEMP
